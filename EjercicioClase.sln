@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Presentation", "1.Presentation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.Domain", "2.Domain", "{32992CC3-D1AD-4538-A45D-CA13AF38368D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.DataAccess", "3.DataAccess", "{6ECD750F-B758-4984-B8C4-2DE380754C9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presentation", "Presentation\Presentation.csproj", "{400B3459-1218-4A1A-A1C1-081E8CABB280}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{400B3459-1218-4A1A-A1C1-081E8CABB280}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{400B3459-1218-4A1A-A1C1-081E8CABB280}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{400B3459-1218-4A1A-A1C1-081E8CABB280}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{400B3459-1218-4A1A-A1C1-081E8CABB280}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{400B3459-1218-4A1A-A1C1-081E8CABB280} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3841C12-1D79-4033-9CB8-C8674F0971C8}
+	EndGlobalSection
+EndGlobal
